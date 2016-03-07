@@ -12,7 +12,7 @@ All numbers are big-endian, unless otherwise specified.
  Offset | Name                | Type (len)   | Notes
 -------:|---------------------|--------------|------------
  0x0000 | unknown             | bytes (9624) |
- 0x2598 | player_name         | str (11)     | all strings are encoded in a format described below
+ 0x2598 | player_name         | str (11)     | see below
  0x25A3 | pokedex_owned       | bytes (19)   | bitfield
  0x25B6 | pokedex_seen        | bytes (19)   | bitfield
  0x25C9 | pocket_item_list    | bytes (42)   | item list format
