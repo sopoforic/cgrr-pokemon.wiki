@@ -112,7 +112,7 @@ the number `123456`.
 Call the MSB 0:
 
  Bit | Meaning
------|---------
+----:|---------
    0 | battle effects (0 for YES)
    1 | battle style (0 for 'SWITCH', 1 for 'SET')
    2 | sound (see below)
@@ -130,7 +130,7 @@ Each bit represents a badge, with 1 meaning that the badge has been acquired,
 and 0 meaning that it has not. Call the MSB 0:
 
  Bit | Badge
------|-------
+----:|-------
    0 | EARTH
    1 | VOLCANO
    2 | MARSH
@@ -257,13 +257,13 @@ otherwise terminated by 0x50, as usual.
 A pokemon list, like `team_pokemon`, but with a briefer format that doesn't
 store calculated data:
 
- Offset | Name     | Type (len) | Notes
--------:|----------|------------|-------
-0x000  | count    | Uint8 (1)   |
-0x001  | species  | Uint8 (21)  |
-0x016  | pokemon  | bytes (660) |
-0x2AA  | ot_names | str (220)   | twenty 11-byte strings concatenated
-0x386  | names    | str (220)   | twenty 11-byte strings concatenated
+ Offset | Name     | Type (len)  | Notes
+-------:|----------|-------------|-------
+  0x000 | count    | Uint8 (1)   |
+  0x001 | species  | Uint8 (21)  |
+  0x016 | pokemon  | bytes (660) |
+  0x2AA | ot_names | str (220)   | twenty 11-byte strings concatenated
+  0x386 | names    | str (220)   | twenty 11-byte strings concatenated
 
 ### pokemon
 
